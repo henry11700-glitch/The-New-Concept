@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI T.H.I.N.K. - Innovación Inteligente</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0a0a0a;
+      color: white;
+    }
+  </style>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- HERO -->
+  <section class="relative h-screen flex flex-col items-center justify-center text-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&q=80');">
+    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+    <div class="relative z-10 max-w-4xl px-4">
+      <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+        Impulsa tu innovación con <span class="text-indigo-400">AI T.H.I.N.K.</span>
+      </h1>
+      <p class="text-lg md:text-xl text-gray-300 mb-8">
+        Metodología de 5 etapas para resolver problemas complejos con el poder de la Inteligencia Artificial.  
+        Desde la idea hasta la implementación real.
+      </p>
+      <a href="#contacto" class="px-8 py-4 bg-indigo-500 hover:bg-indigo-600 rounded-full text-white font-semibold transition-all duration-300 shadow-lg">
+        🚀 ¡Quiero Empezar!
+      </a>
+    </div>
+  </section>
+
+  <!-- SECCIÓN BENEFICIOS -->
+  <section class="py-20 bg-gray-900">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">¿Por qué elegir <span class="text-indigo-400">AI T.H.I.N.K.</span>?</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="bg-gray-800 rounded-xl p-8 shadow-lg hover:scale-105 transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Análisis" class="w-16 mb-4">
+          <h3 class="text-xl font-semibold mb-3">Análisis Preciso</h3>
+          <p class="text-gray-400">Identifica el problema real y sus causas con un enfoque basado en datos y tendencias globales.</p>
+        </div>
+        <div class="bg-gray-800 rounded-xl p-8 shadow-lg hover:scale-105 transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" alt="Creatividad" class="w-16 mb-4">
+          <h3 class="text-xl font-semibold mb-3">Creatividad Potenciada</h3>
+          <p class="text-gray-400">Genera soluciones disruptivas combinando intuición humana con IA generativa.</p>
+        </div>
+        <div class="bg-gray-800 rounded-xl p-8 shadow-lg hover:scale-105 transition">
+          <img src="https://cdn-icons-png.flaticon.com/512/2721/2721267.png" alt="Implementación" class="w-16 mb-4">
+          <h3 class="text-xl font-semibold mb-3">Implementación Rápida</h3>
+          <p class="text-gray-400">Pasa de la idea a la acción con estrategias claras y herramientas inteligentes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO DE CONTACTO -->
+  <section id="contacto" class="py-20 bg-gradient-to-b from-gray-900 to-black">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">📩 Contáctanos</h2>
+      <form action="AQUI_TU_ENDPOINT" method="POST" class="bg-gray-800 p-8 rounded-xl shadow-lg space-y-6">
+        <div>
+          <label for="nombre" class="block text-sm font-medium text-gray-300 mb-2">Nombre</label>
+          <input type="text" name="nombre" id="nombre" required class="w-full p-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Correo electrónico</label>
+          <input type="email" name="email" id="email" required value="henry11700@gmail.com" class="w-full p-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:ring-2 focus:ring-indigo-500" />
+        </div>
+        <div>
+          <label for="mensaje" class="block text-sm font-medium text-gray-300 mb-2">Mensaje</label>
+          <textarea name="mensaje" id="mensaje" rows="4" required class="w-full p-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:ring-2 focus:ring-indigo-500"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 px-6 bg-indigo-500 hover:bg-indigo-600 rounded-lg text-white font-semibold transition">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black py-6 mt-10 text-center text-gray-500 text-sm">
+    © 2025 AI T.H.I.N.K. | Innovación con Inteligencia Artificial | Contacto: <a href="mailto:henry11700@gmail.com" class="text-indigo-400 hover:underline">henry11700@gmail.com</a>
+  </footer>
+
+</body>
+</html>

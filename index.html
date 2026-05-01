@@ -3,85 +3,186 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI T.H.I.N.K. - Innovación Inteligente</title>
+  <title>NEXUS AI Ops | Catálogo Futurista de IA</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
+    :root {
+      --bg: #04050d;
+      --bg-soft: #0a1024;
+      --text: #e6f0ff;
+      --primary: #7c3aed;
+      --secondary: #06b6d4;
+      --accent: #22d3ee;
+    }
+
+    * {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: 'Inter', sans-serif;
-      background-color: #0a0a0a;
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 20%, #132a63 0%, transparent 40%),
+        radial-gradient(circle at 85% 15%, #3b0764 0%, transparent 35%),
+        radial-gradient(circle at 60% 75%, #083344 0%, transparent 40%),
+        var(--bg);
+      min-height: 100vh;
+    }
+
+    .glass {
+      background: rgba(10, 16, 36, 0.56);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(14px);
+    }
+
+    .glow {
+      box-shadow: 0 0 30px rgba(34, 211, 238, 0.2), 0 0 70px rgba(124, 58, 237, 0.18);
+    }
+
+    .grid-bg {
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 34px 34px;
+    }
+
+    .chip.active {
+      background: linear-gradient(90deg, var(--primary), var(--secondary));
+      border-color: transparent;
       color: white;
     }
   </style>
 </head>
-<body class="overflow-x-hidden">
+<body>
+  <header class="sticky top-0 z-30 border-b border-white/10 bg-black/40 backdrop-blur-xl">
+    <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="font-black tracking-widest text-sm md:text-base">⚡ NEXUS AI OPS</div>
+      <a href="#catalogo" class="text-xs md:text-sm px-4 py-2 rounded-full border border-cyan-300/40 hover:bg-cyan-300/10 transition">Ver catálogo</a>
+    </nav>
+  </header>
 
-  <!-- HERO -->
-  <section class="relative h-screen flex flex-col items-center justify-center text-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1400&q=80');">
-    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
-    <div class="relative z-10 max-w-4xl px-4">
-      <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
-        Impulsa tu innovación con <span class="text-indigo-400">AI T.H.I.N.K.</span>
-      </h1>
-      <p class="text-lg md:text-xl text-gray-300 mb-8">
-        Metodología de 5 etapas para resolver problemas complejos con el poder de la Inteligencia Artificial.  
-        Desde la idea hasta la implementación real.
-      </p>
-      <a href="#contacto" class="px-8 py-4 bg-indigo-500 hover:bg-indigo-600 rounded-full text-white font-semibold transition-all duration-300 shadow-lg">
-        🚀 ¡Quiero Empezar!
-      </a>
-    </div>
-  </section>
-
-  <!-- SECCIÓN BENEFICIOS -->
-  <section class="py-20 bg-gray-900">
-    <div class="max-w-6xl mx-auto px-4">
-      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">¿Por qué elegir <span class="text-indigo-400">AI T.H.I.N.K.</span>?</h2>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
-        <div class="bg-gray-800 rounded-xl p-8 shadow-lg hover:scale-105 transition">
-          <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Análisis" class="w-16 mb-4">
-          <h3 class="text-xl font-semibold mb-3">Análisis Preciso</h3>
-          <p class="text-gray-400">Identifica el problema real y sus causas con un enfoque basado en datos y tendencias globales.</p>
+  <main>
+    <section class="relative overflow-hidden py-20 md:py-28 grid-bg">
+      <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="uppercase text-xs tracking-[0.3em] text-cyan-300 mb-4">Plataforma empresarial de automatización</p>
+          <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6">Tu <span class="text-cyan-300">catálogo completo</span> de IA para eliminar tareas sin valor.</h1>
+          <p class="text-slate-300 text-lg mb-8">Centraliza agentes de IA, entornos de trabajo, webs clave y automatizaciones para generar informes, ahorrar horas operativas y escalar tu negocio (empresa o autónomo) con decisiones más rápidas.</p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#catalogo" class="px-6 py-3 rounded-full bg-gradient-to-r from-violet-500 to-cyan-500 font-semibold">Explorar stack IA</a>
+            <a href="#impacto" class="px-6 py-3 rounded-full border border-white/20 hover:bg-white/10">Ver impacto de negocio</a>
+          </div>
         </div>
-        <div class="bg-gray-800 rounded-xl p-8 shadow-lg hover:scale-105 transition">
-          <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" alt="Creatividad" class="w-16 mb-4">
-          <h3 class="text-xl font-semibold mb-3">Creatividad Potenciada</h3>
-          <p class="text-gray-400">Genera soluciones disruptivas combinando intuición humana con IA generativa.</p>
-        </div>
-        <div class="bg-gray-800 rounded-xl p-8 shadow-lg hover:scale-105 transition">
-          <img src="https://cdn-icons-png.flaticon.com/512/2721/2721267.png" alt="Implementación" class="w-16 mb-4">
-          <h3 class="text-xl font-semibold mb-3">Implementación Rápida</h3>
-          <p class="text-gray-400">Pasa de la idea a la acción con estrategias claras y herramientas inteligentes.</p>
+        <div class="glass glow rounded-3xl p-6 md:p-8">
+          <h2 class="font-bold text-xl mb-5">Panel estratégico (demo)</h2>
+          <div class="grid grid-cols-2 gap-4 text-sm">
+            <div class="rounded-2xl p-4 bg-white/5"><p class="text-slate-300">Horas ahorradas/mes</p><p class="text-2xl font-bold text-cyan-300">+126h</p></div>
+            <div class="rounded-2xl p-4 bg-white/5"><p class="text-slate-300">Procesos automáticos</p><p class="text-2xl font-bold text-fuchsia-300">37</p></div>
+            <div class="rounded-2xl p-4 bg-white/5"><p class="text-slate-300">Informes generados</p><p class="text-2xl font-bold text-emerald-300">214</p></div>
+            <div class="rounded-2xl p-4 bg-white/5"><p class="text-slate-300">ROI estimado</p><p class="text-2xl font-bold text-amber-300">3.4x</p></div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FORMULARIO DE CONTACTO -->
-  <section id="contacto" class="py-20 bg-gradient-to-b from-gray-900 to-black">
-    <div class="max-w-4xl mx-auto px-4">
-      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">📩 Contáctanos</h2>
-      <form action="AQUI_TU_ENDPOINT" method="POST" class="bg-gray-800 p-8 rounded-xl shadow-lg space-y-6">
-        <div>
-          <label for="nombre" class="block text-sm font-medium text-gray-300 mb-2">Nombre</label>
-          <input type="text" name="nombre" id="nombre" required class="w-full p-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:ring-2 focus:ring-indigo-500" />
+    <section id="catalogo" class="py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-8">
+          <div>
+            <h2 class="text-3xl md:text-4xl font-black mb-2">Catálogo IA Futurista</h2>
+            <p class="text-slate-300">Clasifica y consulta tus recursos de automatización por tipo.</p>
+          </div>
+          <input id="buscador" type="text" placeholder="Buscar agente, entorno o herramienta..." class="w-full md:w-96 px-4 py-3 rounded-xl border border-white/15 bg-white/5" />
         </div>
-        <div>
-          <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Correo electrónico</label>
-          <input type="email" name="email" id="email" required value="henry11700@gmail.com" class="w-full p-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:ring-2 focus:ring-indigo-500" />
-        </div>
-        <div>
-          <label for="mensaje" class="block text-sm font-medium text-gray-300 mb-2">Mensaje</label>
-          <textarea name="mensaje" id="mensaje" rows="4" required class="w-full p-3 rounded-md bg-gray-700 border border-gray-600 text-white focus:ring-2 focus:ring-indigo-500"></textarea>
-        </div>
-        <button type="submit" class="w-full py-3 px-6 bg-indigo-500 hover:bg-indigo-600 rounded-lg text-white font-semibold transition">Enviar</button>
-      </form>
-    </div>
-  </section>
 
-  <!-- FOOTER -->
-  <footer class="bg-black py-6 mt-10 text-center text-gray-500 text-sm">
-    © 2025 AI T.H.I.N.K. | Innovación con Inteligencia Artificial | Contacto: <a href="mailto:henry11700@gmail.com" class="text-indigo-400 hover:underline">henry11700@gmail.com</a>
+        <div id="filtros" class="flex flex-wrap gap-3 mb-8">
+          <button class="chip active px-4 py-2 rounded-full border border-white/20 text-sm" data-tipo="todos">Todos</button>
+          <button class="chip px-4 py-2 rounded-full border border-white/20 text-sm" data-tipo="agente">Agentes IA</button>
+          <button class="chip px-4 py-2 rounded-full border border-white/20 text-sm" data-tipo="entorno">Entornos</button>
+          <button class="chip px-4 py-2 rounded-full border border-white/20 text-sm" data-tipo="web">Webs IA</button>
+          <button class="chip px-4 py-2 rounded-full border border-white/20 text-sm" data-tipo="proceso">Procesos automatizados</button>
+        </div>
+
+        <div id="gridCatalogo" class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <section id="impacto" class="py-16 border-y border-white/10 bg-black/20">
+      <div class="max-w-7xl mx-auto px-4">
+        <h3 class="text-3xl font-black mb-8">Impacto en Negocio: Menos NVA, Más Resultado</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="glass rounded-2xl p-6">
+            <h4 class="font-bold text-xl mb-2">Administración inteligente</h4>
+            <p class="text-slate-300">Automatiza presupuestos, facturas, seguimiento de cobros y conciliaciones en minutos.</p>
+          </article>
+          <article class="glass rounded-2xl p-6">
+            <h4 class="font-bold text-xl mb-2">Operaciones optimizadas</h4>
+            <p class="text-slate-300">Estandariza SOPs, responde tickets y genera reportes semanales sin trabajo manual repetitivo.</p>
+          </article>
+          <article class="glass rounded-2xl p-6">
+            <h4 class="font-bold text-xl mb-2">Dirección basada en datos</h4>
+            <p class="text-slate-300">Crea cuadros ejecutivos, análisis de riesgo y oportunidades comerciales con IA predictiva.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-10 text-center text-sm text-slate-400">
+    Diseñado para empresas y autónomos que quieren escalar con IA · NEXUS AI OPS · 2026
   </footer>
 
+  <script>
+    const catalogo = [
+      { tipo: 'agente', nombre: 'Agent CFO', uso: 'Control financiero, previsiones de caja y alertas de desviación.' },
+      { tipo: 'agente', nombre: 'Agent Ventas B2B', uso: 'Prospección, secuencias personalizadas y scoring de leads.' },
+      { tipo: 'agente', nombre: 'Agent RRHH', uso: 'Criba curricular, onboarding y encuestas de clima automatizadas.' },
+      { tipo: 'entorno', nombre: 'Workspace Operaciones', uso: 'Kanban + documentación SOP + bots de seguimiento.' },
+      { tipo: 'entorno', nombre: 'Workspace Dirección', uso: 'Panel estratégico con KPIs, riesgos y decisiones pendientes.' },
+      { tipo: 'web', nombre: 'Hub de Prompt Engineering', uso: 'Biblioteca de prompts por área de negocio y nivel de madurez.' },
+      { tipo: 'web', nombre: 'Radar de Tendencias IA', uso: 'Monitoriza herramientas emergentes y cambios regulatorios.' },
+      { tipo: 'proceso', nombre: 'Informe automático semanal', uso: 'Resumen ejecutivo por email con KPIs y recomendaciones.' },
+      { tipo: 'proceso', nombre: 'Flujo de atención cliente', uso: 'Clasifica incidencias, responde FAQs y escala casos críticos.' }
+    ];
+
+    const grid = document.getElementById('gridCatalogo');
+    const buscador = document.getElementById('buscador');
+    const chips = [...document.querySelectorAll('.chip')];
+    let tipoActivo = 'todos';
+
+    const render = () => {
+      const q = buscador.value.toLowerCase().trim();
+      const filtrados = catalogo.filter(item => {
+        const porTipo = tipoActivo === 'todos' || item.tipo === tipoActivo;
+        const porTexto = item.nombre.toLowerCase().includes(q) || item.uso.toLowerCase().includes(q);
+        return porTipo && porTexto;
+      });
+
+      if (!filtrados.length) {
+        grid.innerHTML = '<div class="col-span-full glass rounded-2xl p-6 text-slate-300">No hay resultados con ese filtro. Prueba otro término.</div>';
+        return;
+      }
+
+      grid.innerHTML = filtrados.map(item => `
+        <article class="glass rounded-2xl p-6 hover:-translate-y-1 transition">
+          <p class="text-xs uppercase tracking-widest text-cyan-300 mb-3">${item.tipo}</p>
+          <h4 class="text-xl font-bold mb-2">${item.nombre}</h4>
+          <p class="text-slate-300">${item.uso}</p>
+        </article>
+      `).join('');
+    };
+
+    chips.forEach(chip => chip.addEventListener('click', () => {
+      chips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      tipoActivo = chip.dataset.tipo;
+      render();
+    }));
+
+    buscador.addEventListener('input', render);
+    render();
+  </script>
 </body>
 </html>
